@@ -65,4 +65,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: mehrankeen123/mini-cicd-app:${{ github.sha }}
+          tags: |
+  mehrankeen123/mini-cicd-app:${{ github.sha }}
+  mehrankeen123/mini-cicd-app:latest
